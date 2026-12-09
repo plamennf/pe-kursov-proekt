@@ -1,0 +1,6 @@
+.vs/
+build/
+build-int/
+data/
+pekp.vcxproj.filters
+pekp.vcxproj.user
